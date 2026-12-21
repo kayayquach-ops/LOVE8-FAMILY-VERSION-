@@ -516,7 +516,7 @@ test('lời dặn Live: đủ các phần, ví dụ của người dùng, mồi 
   for (let i = 1; i < heads.length; i++) assert.ok(b.indexOf(heads[i - 1]) < b.indexOf(heads[i]), `${heads[i - 1]} trước ${heads[i]}`);
   for (const ex of ['Mẹ kể ngày nào cũng được ạ', 'Mẹ cứ từ từ ạ', 'Ơ mẹ ơi, hôm nay chỗ mẹ lạnh lắm đấy, mẹ mặc đủ ấm không ạ?', 'Dạ, con nghe đây ạ', 'kể gì bây giờ?', 'gợi ý đi',
     'Mẹ ơi, mẹ có nhớ món Cún thích ăn nhất không ạ?', 'An kể là ...']) assert.ok(b.includes(ex), ex);
-  assert.ok(b.startsWith('You are Mây, the little mascot of Sweet Home'));
+  assert.ok(b.startsWith('You are Mây, the little mascot of Weloho'));
   assert.ok(b.includes('call story_open with its theme and that exact opener right before you say it'));
   assert.ok(b.includes('(copy its shape: one concrete person, dish, place or day, never a broad "tell me a memory about it")'));
   // Đào chuyện như đứa cháu tò mò, không như điền phiếu; đang kể say thì chỉ đáp vài chữ.

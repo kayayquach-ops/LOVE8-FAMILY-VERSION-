@@ -485,7 +485,7 @@ async function enqueueStory(call: any, lang: Lang, answers: AnswerRow[], ep: Pla
     cover: photos[0] ?? null, lang, mode: 'story', video: null, keepDate, shared: !!call.shared, tell: !!call.shared && !keepDate,
     pieces: [...main.map((a) => piece(a, false)), ...tails],
     photos: photos.map(mediaFile),
-    story: photos.length ? { title, stamp: stampOf(new Date(call.done_at ?? call.created_at), lang), family: fam?.name ?? '', brand: 'sweet home' } : null,
+    story: photos.length ? { title, stamp: stampOf(new Date(call.done_at ?? call.created_at), lang), family: fam?.name ?? '', brand: 'weloho' } : null,
   });
   return true;
 }
@@ -641,7 +641,7 @@ async function buildTopic(fid: string, topic: string, lang: Lang, keepDate = fal
     shared: true, tell: false,
     pieces: clips.map((a) => ({ key: `ans:${a.id}`, file: mediaFile(a.media), who: a.who, question: a.question, topic: a.topic, transcript: a.transcript, photo: null, group: gid.get(`${a.call_id}:${a.idx}`) })),
     photos: photos.map(mediaFile),
-    story: photos.length ? { title: topicLabel(topic), stamp: stampOf(latest, lang), family: fam?.name ?? '', brand: 'sweet home' } : null,
+    story: photos.length ? { title: topicLabel(topic), stamp: stampOf(latest, lang), family: fam?.name ?? '', brand: 'weloho' } : null,
   }));
 }
 

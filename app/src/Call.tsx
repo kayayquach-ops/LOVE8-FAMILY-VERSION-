@@ -58,7 +58,7 @@ const NO_AI: TurnAI = { reply: null, follow: null, date: null, confirm: null, st
 const MAX_PHOTOS = 12;
 type Phase = 'ring' | 'talk' | 'photo' | 'bye';
 
-// Sweet Home gọi: đổ chuông, nhấc máy, linh vật hỏi thăm, mời kể một chuyện chính rồi hỏi thêm, xin ảnh, lời nhắn.
+// Weloho gọi: đổ chuông, nhấc máy, linh vật hỏi thăm, mời kể một chuyện chính rồi hỏi thêm, xin ảnh, lời nhắn.
 export function Call({ me, onClose }: { me: Me; onClose: (finished: boolean) => void }) {
   const [phase, setPhase] = useState<Phase>('ring');
   const [mode, setMode] = useState<MascotMode>('idle');

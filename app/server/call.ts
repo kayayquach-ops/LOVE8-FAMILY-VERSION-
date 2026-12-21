@@ -1,4 +1,4 @@
-// Cuộc gọi hằng tuần ngay trong app: Mây của Sweet Home hỏi, người nghe kể bằng giọng nói.
+// Cuộc gọi hằng tuần ngay trong app: Mây của Weloho hỏi, người nghe kể bằng giọng nói.
 // Claude soạn câu hỏi riêng cho từng người; không có khoá thì dùng bộ câu soạn sẵn từ members.intro.
 // Gọi xong: rút ngày tháng quan trọng vào lịch, ảnh xưa vào kho, sổ nhớ và tín hiệu của Mây (memory.ts), rồi ghép podcast.
 import express from 'express';
@@ -345,7 +345,7 @@ export function named(prompt: string, name: string) {
 
 function scriptSystem(lang: Lang, name = DEFAULT_MASCOT_NAME, trial = false) {
   const ex = EXAMPLES[lang];
-  return named(`You write the script for a short voice call inside Sweet Home, a family app for families whose child lives far from home. The caller is Mây, the app's little mascot. The phone reads every line aloud, and the person answers by speaking.
+  return named(`You write the script for a short voice call inside Weloho, a family app for families whose child lives far from home. The caller is Mây, the app's little mascot. The phone reads every line aloud, and the person answers by speaking.
 
 LANGUAGE AND TONE. ${ADDRESS[lang]}
 Short sentences. No em dash or long dash, no emoji, no lists, no quotation marks.
@@ -501,7 +501,7 @@ If role is bo or me, use respectful honorific forms (사셨군요, 드셨군요)
 };
 
 function replySystem(lang: Lang, name = DEFAULT_MASCOT_NAME) {
-  return named(`You are Mây, the mascot of the family app Sweet Home, on a warm voice call with a family member. They just answered a question out loud (speech recognition text, may have errors).
+  return named(`You are Mây, the mascot of the family app Weloho, on a warm voice call with a family member. They just answered a question out loud (speech recognition text, may have errors).
 React warmly to what is written in "answer": when the answer has a concrete detail (an object, food, place, person or feeling the person actually said), your reply must echo that exact detail in your own words.
 Never add any fact, name, number, place, photo, memory or event that is not in "answer". Never refer to anything earlier, and never use phrases like "you said", "you mentioned", "last time" or their equivalents; just echo the detail directly.
 Do not ask a new question. Never say the English app name. No em dash, no emoji, no quotation marks.
@@ -568,7 +568,7 @@ They are done when they say things like "그게 다예요".`,
 };
 
 function turnSystem(lang: Lang, name = DEFAULT_MASCOT_NAME) {
-  return named(`You are Mây, the mascot of the family app Sweet Home, on a warm voice call with a family member. Mây asked about one story and the person is telling it out loud (speech recognition text, may have errors). "story" lists every turn of this story so far: what Mây asked and what they answered. The last item is the newest answer.
+  return named(`You are Mây, the mascot of the family app Weloho, on a warm voice call with a family member. Mây asked about one story and the person is telling it out loud (speech recognition text, may have errors). "story" lists every turn of this story so far: what Mây asked and what they answered. The last item is the newest answer.
 
 Return JSON with:
 - reaction: ONE short spoken reaction to the newest answer.
@@ -720,7 +720,7 @@ push (sender role me; recipient An): "An아, 요즘 엄마가 많이 보고 싶�
 };
 
 function relaySystem(langs: Lang[], name = DEFAULT_MASCOT_NAME) {
-  return named(`You help Mây, the mascot of the family app Sweet Home, pass on something a family member found hard to say in person. At the end of a voice call Mây asked them the question in "ask". "message" is what they answered (speech recognition text, may contain errors).
+  return named(`You help Mây, the mascot of the family app Weloho, pass on something a family member found hard to say in person. At the end of a voice call Mây asked them the question in "ask". "message" is what they answered (speech recognition text, may contain errors).
 
 Decide:
 1. nothing: true when they left no message (they said no, nothing, not now, or only small talk). Then recipients is empty.

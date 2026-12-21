@@ -21,7 +21,7 @@
 .meadow i:nth-child(4n+1) { width: 8px; height: 8px; margin: -4px; animation-duration: 5.4s; }
 @keyframes twinkle { 0%, 100% { opacity: 0; } 50% { opacity: .9; } }
 
-/* Màn chào: "sweet home" nhỏ ở đỉnh, khung hoa văn chấm, giữa là "chào mừng về nhà" viết tay và chữ "bạn" lớn. */
+/* Màn chào: "weloho" nhỏ ở đỉnh, khung hoa văn chấm, giữa là "chào mừng về nhà" viết tay và chữ "bạn" lớn. */
 .hello { align-items: stretch; color: var(--ink); background: transparent; }
 
 /* Khung chấm và bướm tách từ ảnh mẫu 1080x1920. --rw là bề rộng khung mẫu trên màn (điện thoại: cả bề ngang; màn rộng: cột 9:16 ở giữa).
@@ -150,7 +150,7 @@ html[lang="ko"] .wl-right { font-family: 'Noto Serif KR', serif; font-weight: 70
 .ob .vn-glow, .ob .vn-wave i { background: var(--ink); }
 .ob .vn-note { color: var(--soft); }
 
-/* Chuyện vì sao có Sweet Home */
+/* Chuyện vì sao có Weloho */
 .ob .story-lead { margin: 14px 0 0; font-family: var(--f-display); font-weight: 700; font-size: 24px; line-height: 1.24; letter-spacing: -0.02em; }
 .ob .story-line { margin: 12px 0 0; font-size: 17px; line-height: 1.6; color: var(--soft); }
 

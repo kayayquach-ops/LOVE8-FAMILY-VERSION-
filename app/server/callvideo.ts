@@ -336,7 +336,7 @@ function buildAss(v: VideoInput, introPhoto: boolean, extra: string[]) {
   const bodyS = intro ? intro.e - 0.2 : 0, bodyE = outro ? outro.s + 0.3 : total;
 
   // Đầu trang (thương hiệu + người kể) và thanh tiến độ mảnh ở chân.
-  line(bodyS, bodyE, 360, 68, f.sans, 17, C.accent, 'SWEET HOME', `\\fsp6${fade(0.6, 0.5)}`);
+  line(bodyS, bodyE, 360, 68, f.sans, 17, C.accent, 'WELOHO', `\\fsp6${fade(0.6, 0.5)}`);
   line(bodyS, bodyE, 360, 106, f.italic, 30, C.soft, T.name, fade(0.6, 0.5));
   const bar = 'm 0 0 l 440 0 440 3 0 3';
   add(0.3, total - 0.3, `\\an7\\pos(140,1212)\\p1\\c${C.ink}\\alpha&HD8&${fade(0.6, 0.6)}`, bar, 0);
@@ -346,7 +346,7 @@ function buildAss(v: VideoInput, introPhoto: boolean, extra: string[]) {
     if (s.kind === 'intro') {
       // Có ảnh: ảnh mở đầu trong khung, tên dưới ảnh. Không ảnh: tên đặt giữa trang giấy.
       const y = introPhoto ? 1020 : 600, big = introPhoto ? (f.kr ? 44 : 50) : (f.kr ? 52 : 60);
-      if (!introPhoto) line(s.s + 0.1, s.e, 360, y - 92, f.sans, 18, C.accent, 'SWEET HOME', `\\fsp6${fade(0.6, 0.35)}`);
+      if (!introPhoto) line(s.s + 0.1, s.e, 360, y - 92, f.sans, 18, C.accent, 'WELOHO', `\\fsp6${fade(0.6, 0.35)}`);
       line(s.s + 0.3, s.e, 360, y, f.serif, big, C.ink, T.tells, `${fade(0.7, 0.35)}${rise(360, y, 700)}`);
       line(s.s + 0.55, s.e, 360, y + 62, f.italic, f.kr ? 28 : 32, C.accent, T.what, `${fade(0.8, 0.35)}${rise(360, y + 62, 800)}`);
       line(s.s + 0.8, s.e, 360, y + 120, f.sans, 17, C.muted, upper(T.date, v.lang), `\\fsp4${fade(0.8, 0.35)}`);
@@ -374,7 +374,7 @@ function buildAss(v: VideoInput, introPhoto: boolean, extra: string[]) {
       const lh = (f.kr ? 42 : 48) * 1.36, top = 600 - (lines.length * lh) / 2;
       lines.forEach((l, i) => line(s.s + 0.2, total, 360, Math.round(top + lh * (i + 0.5)), f.serif, f.kr ? 42 : 48, C.ink, l, `${fade(0.7, 1.2)}${rise(360, Math.round(top + lh * (i + 0.5)), 800)}`));
       line(s.s + 0.6, total, 360, Math.round(top + lines.length * lh + 40), f.italic, f.kr ? 28 : 32, C.accent, T.bye, fade(0.8, 1.2));
-      line(s.s + 0.9, total, 360, 1090, f.sans, 17, C.accent, 'SWEET HOME', `\\fsp6${fade(0.8, 1.2)}`);
+      line(s.s + 0.9, total, 360, 1090, f.sans, 17, C.accent, 'WELOHO', `\\fsp6${fade(0.8, 1.2)}`);
       if (T.family) line(s.s + 1.0, total, 360, 1128, f.italic, 26, C.muted, T.family, fade(0.8, 1.2));
     }
   }

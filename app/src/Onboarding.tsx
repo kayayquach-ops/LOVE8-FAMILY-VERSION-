@@ -78,7 +78,7 @@ export async function sendKept() {
   if (k.dob) await fetch('/api/me/dob', { method: 'PUT', headers: { 'content-type': 'application/json', authorization: `Bearer ${token.get()}` }, body: JSON.stringify({ dob: k.dob }) }).catch(() => {});
 }
 
-// Chuyện vì sao có Sweet Home, kể chậm từng trang (chữ ở khoá onboarding.story.<trang>.a / .b).
+// Chuyện vì sao có Weloho, kể chậm từng trang (chữ ở khoá onboarding.story.<trang>.a / .b).
 const STORY = ['room', 'room', 'home', 'letter', 'letter'] as const;
 const storyLine = (page: number, part: 'a' | 'b') => t(`onboarding.story.${(page + 1) as 1 | 2 | 3 | 4 | 5}.${part}`);
 
@@ -87,7 +87,7 @@ const SEEN = ['week', 'months', 'year', 'together'] as const;
 const LOVE = ['often', 'sometimes', 'never'] as const;
 type Kid = 'son' | 'daughter' | 'both';
 
-// Vào app như một cuộc trò chuyện: bạn là ai, nhớ nhà thế nào, rồi nghe kể vì sao có Sweet Home và vào nhà.
+// Vào app như một cuộc trò chuyện: bạn là ai, nhớ nhà thế nào, rồi nghe kể vì sao có Weloho và vào nhà.
 export function Onboarding({ onDone }: { onDone: (pending?: JoinWaitInfo) => void }) {
   const lang = useLang();
   // Đi Google rồi quay về thì link mời đã rời thanh địa chỉ: lấy lại mã nhà đã giữ cùng phiên Google.
@@ -300,7 +300,7 @@ export function Onboarding({ onDone }: { onDone: (pending?: JoinWaitInfo) => voi
         <button className="screen hello" onClick={() => { sfx('hello'); void startMusic(); setStep('role'); }} aria-label={t('onboarding.hello.aria')}>
           <HelloFrame />
           <div className="hello-top" aria-hidden>
-            <div className="hello-brand">sweet home</div>
+            <div className="hello-brand">weloho</div>
           </div>
           <Welcome />
           <div className="center" />
@@ -499,7 +499,7 @@ export async function shareInvite(code: string, family: string) {
   // Link nằm ngay trong lời nhắn: Zalo, Messenger, iMessage hay bỏ `url` riêng khi có `text`, khiến người nhận chỉ thấy mã mà không có link.
   const text = `${t('invite.text', { family, code })}\n${url}`;
   if (navigator.share) {
-    try { await navigator.share({ title: 'Sweet Home', text }); return; } catch (e) {
+    try { await navigator.share({ title: 'Weloho', text }); return; } catch (e) {
       // Tự đóng bảng chia sẻ thì thôi; máy không cho chia sẻ thì chép lời mời.
       if ((e as Error).name === 'AbortError') return;
     }
@@ -796,7 +796,7 @@ export function Greeting({ onDone }: { onDone: () => void }) {
       <Meadow />
       <button className="screen hello" onClick={close} aria-label={t('onboarding.hello.aria')}>
         <HelloFrame />
-        <div className="hello-top" aria-hidden><div className="hello-brand">sweet home</div></div>
+        <div className="hello-top" aria-hidden><div className="hello-brand">weloho</div></div>
         <Welcome />
       </button>
     </div>

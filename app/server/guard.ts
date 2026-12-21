@@ -7,7 +7,7 @@ export type Allow = { prevCall: boolean; ownStory: boolean; photos: boolean; mes
 // i18n-ok-begin: dấu hiệu bịa và tên gọi chung theo từng thứ tiếng, không phải chữ hiện cho người dùng.
 // Chữ viết hoa được phép dù không có trong dữ liệu: xưng hô, tên app, ngày lễ, thứ trong tuần.
 const NAME_OK = new Set([
-  'bố', 'mẹ', 'con', 'bà', 'ông', 'cô', 'chú', 'dì', 'anh', 'chị', 'em', 'mây', 'sweet', 'home', 'tết',
+  'bố', 'mẹ', 'con', 'bà', 'ông', 'cô', 'chú', 'dì', 'anh', 'chị', 'em', 'mây', 'sweet', 'home', 'weloho', 'tết',
   'i', 'mom', 'dad', 'mommy', 'daddy', 'mum', 'mother', 'father', 'ok', 'okay', 'oh', 'hi', 'hello', 'hey',
   'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday',
   'new', 'year', 'lunar', 'christmas', 'easter', 'thanksgiving', 'chuseok', 'seollal', 'may',
